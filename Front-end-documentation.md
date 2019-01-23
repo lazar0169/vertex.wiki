@@ -1,4 +1,7 @@
 * **[01_Fazi-CMS_FE_Router -  Router module documentation](https://docs.google.com/document/d/1-fmnqj_EegqyI9RpaLFsDFfOQtl3EkGv1Rfinwlo6JE/edit?usp=sharing)**
 
 * **[02_Fazi-CMS_FE_Form - Form module documentation](https://docs.google.com/document/d/1y_3qlioaUd-0nNW_GQyzAB2MFjyKB9Qmocqaht2oAK0/edit?usp=sharing)**
+
 * **[03_Fazi-CMS_FE_Localization - Localization module documentation](https://docs.google.com/document/d/1hkc237qQSwXc7d6Z9WFHUSE-dvyeG5urbsN48KXVFJI/edit?usp=sharing)**
+
+* **[05_Fazi-CMS_FE_Communication - Communication module documentation](https://docs.google.com/document/d/16D7sesfmsIo7--vcVUr0b5a0B9ZV1x6sV-m0KGMMiPY/edit?usp=sharing)**
