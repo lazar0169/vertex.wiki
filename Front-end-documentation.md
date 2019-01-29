@@ -4,6 +4,8 @@
 
 * **[03_Fazi-CMS_FE_Localization - Localization module documentation](https://docs.google.com/document/d/1hkc237qQSwXc7d6Z9WFHUSE-dvyeG5urbsN48KXVFJI/edit?usp=sharing)**
 
+* **[04_Fazi-CMS_FE_Validation - Validation module documentation](https://docs.google.com/document/d/1cLcQT3qo2dCiCAOftKmJncQBdIeQrFOiyHo2N0ha3oo/edit?usp=sharing)**
+
 * **[05_Fazi-CMS_FE_Communication - Communication module documentation](https://docs.google.com/document/d/16D7sesfmsIo7--vcVUr0b5a0B9ZV1x6sV-m0KGMMiPY/edit?usp=sharing)**
 
 * **[06_Fazi-CMS_FE_Notifications - Notifications module documentation](https://docs.google.com/document/d/1x6vRx-_R8odA7yPOkOmYvmzuF5g8xYQG9VTvySVzuuQ/edit?usp=sharing)**
