@@ -8,7 +8,7 @@
 
 * **[06_Fazi-CMS_FE_Notifications - Notifications module documentation](https://docs.google.com/document/d/1x6vRx-_R8odA7yPOkOmYvmzuF5g8xYQG9VTvySVzuuQ/edit?usp=sharing)**
 
-* **[07_Fazi-CMS_FE_Template-engine - Template-engine module documentation](https://docs.google.com/document/d/1isRcc4jNc-qAUBm023M-0mcK9PWktmCcUitAeNzS4NM/edit?usp=sharing)**
+* **[07_Fazi-CMS_FE_Template-engine - Template-engine module documentation(https://docs.google.com/document/d/1isRcc4jNc-qAUBm023M-0mcK9PWktmCcUitAeNzS4NM/edit?usp=sharing)**
 
 * **[08_Fazi-CMS_FE_Application - Application module documentation]
 (https://docs.google.com/document/d/1j-Wn47URwQMxVtEFhX4aJ8Vj0jvuqwos5ZUIUKAMrT0/edit?usp=sharing)**
